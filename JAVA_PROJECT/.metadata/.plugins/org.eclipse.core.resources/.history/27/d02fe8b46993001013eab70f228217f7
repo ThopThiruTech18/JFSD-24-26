@@ -1,0 +1,8 @@
+package in.versionit.nestedforloop;
+
+public class NestedForLoopExample {
+	public static void main(String[] args) {
+		
+	}
+
+}

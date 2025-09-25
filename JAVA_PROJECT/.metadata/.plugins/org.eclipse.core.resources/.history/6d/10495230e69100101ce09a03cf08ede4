@@ -1,0 +1,12 @@
+package in.versionit.conditionalstatement;
+
+public class SwitchCaseExamples {
+	
+	public static void main(String[] args) {
+		
+		
+		
+		
+	}
+
+}

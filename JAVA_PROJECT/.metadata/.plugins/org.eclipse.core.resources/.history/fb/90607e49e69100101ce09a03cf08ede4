@@ -1,0 +1,21 @@
+package in.versionit.conditionalstatement;
+
+public class SwitchCaseExamples {
+	
+	public static void main(String[] args) {
+		
+		int roomNo=1;
+		switch (roomNo) {
+		
+		case 1: System.out.println("Room No 1");
+		case 2: System.out.println("Room No 2");
+		case 3: System.out.println("Room No 3");
+		case 4: System.out.println("Room No 4");
+		case 5: System.out.println("Room No 5");
+		
+		}
+		
+		
+	}
+
+}

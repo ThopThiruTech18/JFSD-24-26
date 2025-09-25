@@ -1,0 +1,20 @@
+package in.versionit.conditionalstatement;
+
+public class ConditionalStatements {
+	
+	
+	public static void main(String[] args) {
+		
+		/*
+		  90 to 100 --> A-Grade
+		 */
+		
+		
+		
+		
+		int percentage=90;
+		
+		
+	}
+
+}

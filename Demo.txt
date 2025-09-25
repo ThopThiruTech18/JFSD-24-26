@@ -1,0 +1,1322 @@
+Name 		: Mr.Thirumalesh
+Experience  : 8+ Yrs(4-companies)
+TechStack   : Java,
+			AdvJava(
+				Jdbc,
+				jsp,
+				servlet)
+			  Spring,
+			  SpringBoot,
+			  Microservices.
+			  
+			  Mysql,Oracle,PGsql,Mongo.
+			  
+			  HTML,CSS,JS,BOOTSTRAP,REACT,ANGULAR.
+			  
+			  AWS(EC2,S3),AZURE,GCP
+			  AWS(EC2,S3,RDS)
+			  10*1,00,000=10,000,00
+			  
+			  GitHub Copilot,ChatGPT.
+Role   :  Tech Lead
+			  
+Java Full stack program:
+-------------------------
+1)Backend Technologies + Databases
+2)FrontEnd Technlogies
+3)RealTime Project(E-Commerce App)+Real Time Tool(15+ tools)
+4)AI Technlogies(ChatGpt,DeepSeek,Gemini,GitHub Copilot)
+
+Pre-Requisites: Time + Dedication + Concentration
+Duration      : 5 to 6 months.
+
+
+1)Backend Technologies + Databases:
+------------------------------------
+	Java,
+	AdvJava(Jdbc,jsp,servlet)
+	Spring,
+	SpringBoot,
+	Microservices.
+	
+	Language:
+	---------
+	Language is mediator for the communication.
+	1) Human langueage
+	2) Programming languaes
+	
+	1) Human langueage
+	------------------
+	One person wants to communicate with another person 
+	we are having human langueges in the market.
+	
+	Ex: English,Hindi,Telugu.....
+	
+	
+	2) Programming languaes:
+	------------------------
+	One person wants to communicate with machine/Computer
+	we are having Programming languaes.
+	
+	Ex: Java,Python,C,C++,PHP......
+	
+	
+	Java:
+	-----
+	Java is a programming language.
+	By using only java we can develop the standalone applications.
+	Sun-microsystem is developed the java language.
+	
+	standalone applications:
+	------------------------
+	Only one person can access at time.
+	Download/Install sofware than only that person can access.
+	
+	EX: NotePad,Eclipse,Calculator....
+	
+	Jdbc:
+	-----
+	JDBC stands for java database connectivity
+	It is a mediator between java and database.
+	By using jdbc we can communicate with any database 
+	available in the market.
+	
+	jsp:
+	----
+	JSP java server pages.
+	By using jsp we can develop the frontend layer.
+	By using jsp we can develop the dynamic web pages.
+	
+	servlet:
+	--------
+	Servlets is going to handle the request and response.
+	For controller layer development we are going to use servelts tech.
+	It is going to handle which req go to the which method.
+	
+	SpringBoot:
+	-----------
+	It is java based framework.
+	It is a semi developed software.
+	
+	App =  business + common logic
+	
+	
+	Banking:
+	--------
+	Withdraw
+	Doposite
+	Transfer
+	Check balance
+	
+	E-Commerce:
+	----------
+	Order
+	Payment
+	Tracker
+	
+	
+	Monolithic application:
+	----------------------
+	If we develop all the functionalities in the single project/jar
+	
+	Microservices:
+	--------------
+	If we develop all the funtionalities separate jar/project
+		
+2)FrontEnd Technlogies:
+-----------------------
+ HTML,
+ CSS,
+ JS,
+ BOOTSTRAP,
+ REACT,
+ ANGULAR.
+ 
+  HTML: Html Stands for hypertext markup language
+        By using html we can develop body/structure of the webpage
+		By using html we can develop static webpages.
+  CSS: CSS cascading style sheet
+	   By using css we can apply the colors for the html static pages
+ 
+  JS: By using using java script we can provide the actions.
+  
+  BOOTSTRAP: It is a css framework.
+			By using bootstrap we can develop the device frindly applications.
+			
+  REACT: It is library.
+		 React is developed by facebook.
+		 
+  ANGULAR: It is framework.
+		React is developed by google.
+		
+3)RealTime Project(E-Commerce App)+Real Time Tool(15+ tools):
+-------------------------------------------------------------
+Jira: todo--> in-progress --> done
+	Task assignee software 
+	Project management software
+	Bug reporting sofware.
+	
+GitHub: Source code repository server
+------
+Kafka: Message broker
+Redis : It is a cache
+Docker : It is containerization.
+K8S:
+Jenkins
+Nexus
+JUnit
+Jmeter
+Swagger
+Postman
+Jacoco
+Log4J/SLF4J
+
+Java:
+-----
+It is programming language.
+James Gosling is the team lead at the time of java language development.
+Java is cames into the market in the year of 1996.
+Sun-microsystem company develop the java langauge.
+Currently java language under the licence of Oracle company.
+From java 6th version onwards Oracle company maintaining the java software.
+LTS: Java-8,java-11,java-17,java-21
+
+Moral:WORA(Write once run any where)
+
+Features:
+---------
+Simple 				: Operators overloading,Pointers,Memory Management.
+
+Platform Independent : Onc we develoop the java code, we can run on any os.
+                       JVM is making our java is platform independent.
+					   
+Robust(Strong) : 1) Exception handling,[1..50(issue)...100][TG-->THUNGBHADRA->AP]
+				 2) Automatic memory management.
+				 
+Multithredded : We can complete multiple tasks at a time.
+				Ex: Bank Statements,Greeting message.....
+				
+Secure: If we compile the java code, By default java providing security.
+
+OOPS : Object oriented programming system.
+      In the java everthing we can represets object format.
+	 1)Abstraction
+	 2)Encapsulation
+	 3)Polymorphism
+	 4)Inheritence
+	 
+	 1)Abstraction:
+	 ---------------
+	 We can see  the required fuctionaly, It will hide the unnecessory details
+	
+	 Ex: ATM Center.
+	
+	
+	 2)Encapsulation:
+	 ---------------
+	 Wrapping of variables and methods in a class called Enapsulation.
+	 
+	 Ex: Capsule
+	 
+	 3)Polymorphism : If we perform single task in multiple ways.
+					Ex: a+b, a+b+c, a+b+c+d....
+	 
+	 4)Inheritence : Parent child relationship
+					 Getting the properties from parent to child called as Inheritence
+					   
+
+Java Installation process:
+--------------------------
+1) Go to the browser
+2) Search Java8 Sofware download
+3) JDK(64-bit)
+4) Click check box
+5) Click on jdk-8
+6) If we are doing first,We need to create the account(Second Time-> login).
+7) Once login successfully Completed(Automaticlly download the java8 s/w)
+
+
+JDK: JDK stands for java development kit.
+	 It is available physically.
+	 It is providing java development tools by using those tools
+	 we can develop the any application(standalone,web,distributed,Mobile).
+
+JRE: Java Runtime environment.
+     Jre is providing the environment to compile & Execution.
+	 It is available physically.
+
+JVM:  Java virtual machine
+	  JVM inside the JRE.
+	  It is available virtually.
+	  It will take the byte code 
+	  It will validate the byte code
+	  and it will convert machine understandable format.
+	  When ever running the java program JVM is going to allocate the memory
+	  Once execution is completed jvm goint to de-allocate the memory.
+	  JVM is making our java as a platform independent.
+	  
+	
+Translators:
+------------
+Translator : The process of converting one format to another format.
+1) Interpreter
+2) Compilor
+3) Assembler
+
+1) Interpreter:
+---------------
+It is used execute the code line by line.
+If we use the interpreter we are going to get performance issues.
+
+2) Compilor:
+-------------
+It is used to execute the entire code in single shot.
+If we use translator as a compilor, java code execution completed quickly.
+
+3)Assembler:
+-------------
+It is used to convert the assemblet language into the machine understandable language.
+
+Editions in the java:
+---------------------
+J2SE
+J2EE
+J2ME
+J2SE: Java standard edition.
+	  By using j2se we can develop the standalone application.
+	  Ex: Notepad,Eclipse,Calculator...
+	  
+J2EE: Java enterprise edition.
+	  By using j2ee we can develop the enterpraise applications,web apps.
+	  Ex: Flipkart,Amazon,Zepto...
+	  
+J2ME: Java mobile/micro edition
+	  By using J2ME we can develop the mobile apps.
+	  
+	  Whatsapp,Fb,Gmail...
+	  
+JVM Architecture:
+-----------------
+1)ClassLoader Subsystem[Load .class]
+2)Method Area[Class Structure]
+3)Heap Area[Store Objects]
+4)Java Stack[Current line execution details]
+5)PC Register[next line execution details]
+6)Native stack[Non-java code]
+7)Execution Engine[Interpreter + JIT Compilor][Execut-->Output]
+8)Native Interface[Non-java code]
+9)Native Librarye[Non-java code libraries]
+
+
+1)ClassLoader Subsystem:
+------------------------
+It is used load the .class files into the JVM memory.
+
+
+2)Method Area:
+--------------
+It is used the java class structure.
+ClassName,Variable Names,Methods....
+
+3)Heap Area:
+-------------
+It is used to store all the objects.
+
+
+Syntax: ClassName refVar = new ClassName();
+	Demo  demo1=new  Demo ();
+	Demo  demo2=new  Demo ();
+
+	..
+	Demo  demo10=new  Demo ();
+	
+4)Java Stack :
+-------------
+It is used to store current line execution details.
+
+5)PC Register :
+-------------
+It is used to store next line execution details.
+
+
+6)Native stack:
+--------------
+It is used to store the non-java code current execution details.
+Our JVM is developed by using c-language.
+Thats why JVM can understand C-language also.
+
+7)Execution Engine[Interpreter + JIT Compilor]
+-----------------------------------------------
+It is used execute the java code and it will give the output.
+Execution Engine Consists of two components 1)Interpreter 2)JIT Compilor
+	  
+8)Native Interface:
+-------------------
+It is used to write the non-java code(c-language).
+
+9)Native Library:
+------------------
+It is providing some c-language libraries
+By using c-libraries we can use c-language code in the java code.
+
+Java Programming structure.
+---------------------------
+Package statement[0-1 time][1-mandatory][0-practice]
+Import statements[0-N times]
+Class statements/Interface statements/Enum[1 - n times][1- mandatory]
+Variables[0-N Times]
+Methods[0-N Times]
+
+Java Code development;
+----------------------
+1) Text editors
+    1) Note Pad
+	2) Notepad++
+	3) Sublime text...
+2) IDES(Integration development environment.
+	1)Eclipse
+	2)Sts[Spring tool suite]
+	3)Intellij Ide
+	
+Eclipse IDE downlod process:
+-----------------------------
+1) Go to the browser
+2) Search with : https://www.eclipse.org/downloads/
+3) Select  download dropdown
+		-> Download86-64x
+		
+How to create the java project:
+-------------------------------
+file -> new -> other option(if your not able see java project).
+            -> click on java project
+			-> click next
+			-> Give the project name
+				(dont start with numbers
+			-> EX: Project Name : FirstProject
+				(_,$ dont use other speciali chars)
+				(dont start with numbers: Ex: 1First(wrong),F1irst)
+			
+
+Project : First time we need to create the java project
+Package : In the project we can create any no of packages
+		  Package:Group of classes/interfaces/Enums
+		  
+Variables:
+----------
+        It is used to store the data.
+		
+		int number1=10;
+		number2=10.20;
+		name="VersionIt";
+		ch='V'
+		isPass=true;
+		
+		Two Steps approach:
+		---------------------
+		Declaration:
+				 int number;
+		Initiolization:
+		          number=100;
+				  
+		Single Step approach:
+		---------------------
+		Declaration & Initiolization
+		int number=100;
+		
+		
+				 
+		
+DataTypes:
+----------
+DataType: It is used to specify which type of data storing into the variable.
+
+int number1=10;
+double number2=10.20;
+String name="VersionIt";
+char ch='V';
+boolean isPass=true;
+
+1)Premitive DataType:
+2)Non-Primitive DataType
+
+		1)Premitive DataType:
+		---------------------
+							Integral:             Default 
+										byte  -->  0     -> 1Bytes
+										short -->  0     -> 2Bytes
+										int   -->  0     -> 4Bytes
+										long  -->  0     -> 8Bytes
+							
+							Decimal :   float -->  0.0   -> 4Bytes
+										double-->  0.0   -> 8Bytes
+							Character:  char  -->  empty --> 2Bytes
+							Boolean  :  boolean--> false --> 1byte
+							
+		2)Non-Primitive DataType(Refence DataType)(Objects):
+		----------------------------------------------------
+			String 
+            Arrays
+			ArrayList
+			LinkedList
+			Vector
+			Stack
+			
+			Employee
+			Demo
+			Product...
+			Object
+			
+1)Premitive DataType:
+---------------------
+							Integral:
+										byte
+										short
+										int 
+										long
+							
+							Decimal :   float
+										double
+							Character:  char
+							Boolean  :  boolean
+			
+Integral:
+---------
+		byte  : It is used the integer numbers
+		       It will store the +ve & -ve Numbers.
+			   Default value : 0.
+			   Size          : 1-Byte
+			   
+			   Ex: byte number=120;
+				   byte number=-120;
+			   
+		short : It is used the integer numbers
+				It will store the +ve & -ve Numbers.
+				Default value : 0.
+				Size          : 2-Byte
+				
+				Ex: short number=1000;
+				    short number=-1000;
+		
+		int   : It is used the integer numbers
+				It will store the +ve & -ve Numbers.
+				Default value : 0.
+				Size          : 4-Byte
+				
+				
+				Ex: int number=1000;
+				    int number=-1000;
+		
+		long   :It is used the integer numbers
+				It will store the +ve & -ve Numbers.
+				Default value : 0.
+				Size          : 8-Byte
+				
+				Ex: int phno=8900088048;
+				    int number=-8900088048;
+
+Decimal :   float : It is used to store the decimal numbers
+				    It will store the +ve & -ve decimal Numbers.
+					It is used to store the 4-bytes memory
+					Default value is 0.0
+						Ex: float price=85.05f;
+				            float percentage=90.50f;
+			double : It is used to store the decimal numbers
+				     It will store the +ve & -ve decimal Numbers.
+					 It is used to store the 8-bytes memory
+					 Default value is 0.0
+						Ex: double price=85.05;
+				            double percentage=90.50;
+
+
+Character:  
+			char:
+			-----
+			It is used to store the alphanumeric characters.
+			[0-9][a-z][A-Z][Special Chars]
+			The size of the char data type is 2-Bytes
+			Default value of char datatype we can see empty(\u0000).
+			
+			Ex: char firstChar='V';
+			    char specialSymbol='&'
+				char number='9'
+	
+Boolean  :  boolean it is used to store the boolean data(true or false)
+	
+			boolean it is used to store the boolean data(true or false)
+			
+			Ex: boolean isVoteEligible=true;
+				boolean isPass=true;
+            			
+2)Non-Primitive DataType(Refence DataType)(Objects):
+----------------------------------------------------
+			
+			Pre-Defined Classes:
+			--------------------
+			String 
+            Arrays
+			....Object.
+			
+			User-Defined Classes:
+			----------------------
+			Employee
+			Demo
+			Product...
+			
+
+Pre-Defined Classes:
+--------------------
+String 
+Arrays
+Object.
+
+String:
+-------
+String is nothing but group of characters.
+[A-Z][a-z][0-9][Special characters]
+
+Ex: String name="Hari1&";
+	String name="Hari";
+	
+Arrays:
+-------
+Variable: If we want to store the data we can use variable
+          if we use the variables at time we can only one value.
+		  
+		  1000
+		  
+		  Ex: int number1=1; 
+			  int number2=2;
+			  int number3=3;
+			  ...
+			  ..
+			  int number1000=1000.
+			  
+		int size = 4 X 1000 =4000Bytes
+		
+Arrays:
+-------
+Arrays are used to store the data.
+we can store any number of values.
+
+int[] number1=new int[]{1,2,3,4,5....1000}
+
+4000-4=3996 save.
+
+Object:
+-------
+Object is a super class for the all the classes.
+For every class (Pre-Defined +User-Defined class) Super class is Object class
+In the object class 11 methods availeble
+
+1)equals()
+2)hashCode()
+3)getClass()
+4)wait()
+5)wait(1-var)
+6)wait(2-var)
+7)notify()
+8)notifyAll()
+9)finalize()
+10)clone()
+11)toString()
+
+
+Naming Conventions:
+-------------------
+Variables
+Methods
+Classes
+Interfaces
+Constants
+
+
+Note:
+-->[A-Z],[a-z],[0-9],_,$
+
+-->Dont give spaces in the middle
+
+-->Don't Start with the number
+
+-->When we are writing the names of var,
+									methods,
+									Classes,
+									Interfaces,
+									Constants,
+									Packages
+									Dont use keywords.
+
+
+Variables:
+---------
+Variable names should be start with small letters. Ex: String name="kiran";
+Dont start with the numbers		Ex: String 6name="kiran";(X)String n2a3m4e6="kiran";(Right)				   
+We can use _,$ Ex: int _num_ber_=10;, int $num$ber$=10;,int &num$ber*=10;(X)
+
+
+firstNumber,secondNumberOne
+
+Methods:
+--------
+Methods names should be start with small letters. addNumber(){}
+
+
+Classes/Interfaces:
+-----------------
+Class/Interface name should be start with capital letter.
+
+class EmployeeService{}
+interface IEmployeeService
+
+constants:
+----------
+Constants we need to use all uppercase letters only
+double PI = 3.14159265359;
+double UPPER_LIMIT_NUMBER = 0x1.fffffffffffffP+1023;
+
+packages:
+--------
+all the letter or words should  be small letters only.
+if we are having more than one word, we need to keep dot(.) Ex:in.vesionit
+
+
+Operators:
+----------
+Operators: Operators are used to perform the operations
+
+
+Arithmetic Operator:
+Assignment Operator
+Relational Operator
+Comparison Operators
+Logical Operator
+Unery Operator
+new Operator
+doller Operator
+Ternary operator
+
+
+Arithmetic Operator:
+---------------------
+ Addition         -->  +
+ Substraction     -->  -
+ Multiplication   -->  *
+ Division         -->  /
+ Remainder        -->  %
+ 
+ 
+Assignment Operator:
+--------------------
+int number=10;
+
+
+Relational Operator/Comparison:
+------------------------------
+Less Than                  	-->    <
+Less than or equal          -->    <=
+Greater than 				-->    >
+Greater than equal to		-->    >=
+equls						-->    ==
+Not equals					-->    !=
+
+
+Logical Operator:
+----------------
+Logical and                -->    &&
+logical or 				   -->    ||
+logical not                -->    !
+
+
+and: If all the condions true --> true
+
+10 Conditions --> If all condotions true -> true.
+10 Conditions --> If 1-Cond false -> false.
+
+OR:
+---
+10 Conditions --> min one condition should be true --> true
+10 Conditions --> if all the condition false --> false
+
+not:
+---
+!true--> false
+!false--> true
+
+
+
+Unery Operator:
+--------------
+Pre  --> same line
+post --> next line
+Increment                  -->  ++
+Decrement				   -->  --
+	
+		Increment          --> Pre-Increment[++a],Post-Increment(a++)
+		Decrement		   --> Pre-Decrement[--a],Post-Decrement(a--)
+		
+		Pre-Increment/Pre-Decrement
+		--> It will increment int the current/Present line
+		Post-Increment/Post-Increment
+
+
+new Operator:
+-------------
+For the creation of object, We are going to use new keyword.
+
+Employee[empId,empName,empSal][takeInput(),printData()]
+
+ --> Employee emp1=new Employee();
+
+
+doller Operator:
+---------------
+It is used to fix the specific datatype in the collections.
+int->Integer
+ArrayList<Integer> number=new ArrayList<>();
+ArrayList<String> names=new ArrayList<>();
+
+
+ArrayList<String> list=new ArrayList();
+list.add(101);(X)
+list.add("kiran");
+
+Ternary operator:
+------------------
+It is used to check the condition is true or false.
+boolean isEligibleForVoting1=(age > 18)?true:false;
+String isEligibleForVoting2=(age > 18)?"Eligible for the voting":"Not eligible for the voting";
+
+
+
+
+Arithmetic[+,-,*,/,%]
+Relational/Comparison[>,>=,<,<=,>,>=]
+Logical[&&,||,!]
+Unery Operator
+[Increment
+	[pre-increment-> ++a,
+	post-increment->a++,
+ Decrement
+	[pre-decrement-> --a]
+	[post-decrement-> a--]
+new Operator(new)
+doller Operator(<>)
+Ternary Operator.
+	
+	
+	
+Loops:
+------
+It used to iterate the data multiple times called Loops.
+
+For-Loop 
+For-Each-loop
+While loop 
+Do-while
+
+Welcome to versionIt
+Welcome to versionIt
+Welcome to versionIt
+Welcome to versionIt
+Welcome to versionIt
+
+for(int i=1;i<=100000;i++){System.out.println("Welcome to versionIt"):
+
+
+NOTE:
+-----
+where is Starting point.
+where is Ending point.
+How many steps you want to perform every times
+++  -->  <
+--  -->  >
+
+
+
+For-Loop:
+---------
+It is used to iterate the data multiple times.
+When we are goint to use for loop;
+---------------------------------
+When we are having fixed number of iteration than we can for the for-loop.
+
+Syntax:
+-------
+for(declartion;condition;incre/decre)
+{
+ //statements
+}
+      
+Ex:	  for(int i=1;i<number;i++)
+		{
+		 systm.out.println(i)
+		}
+
+While loop:
+-----------
+It is used to iterate the data multiple times.
+When we are goint to use While loop;
+---------------------------------
+When we don't dont know the fixed no of iteration at the time we can use the while loop
+
+Ex: 1 to 10 or 1 to 10
+
+
+
+Syntax:
+--------
+			while(condition)
+			{
+			//statements;
+			
+			Increment/Decrement
+			}
+			
+Ex:
+	   //1,2,3....100
+		int start=1;
+		int end=100;
+		
+		while(start <=end)
+		{
+			System.out.println(start);
+			
+			start++;
+		}
+		
+do-While loop:
+--------------
+
+
+Syntax:
+--------
+			do
+			{
+			//statements;
+			
+			Increment/Decrement
+			}
+			while(condition);
+			
+			
+			Ex:
+			---
+		int start = 1;
+		int end = 100;
+
+		do {
+			System.out.println(start);
+
+			start++;
+		} while (start <= end);
+		
+		
+While loop: It is used to print the data 0 to n times
+do-while loop: It is used to print the data atleast 1 to n times
+		
+		
+WAJP Print the numbers from 10 to 1
+WAJP Print the numbers fron 100 to 1
+			
+
+   Conditional Statements:
+   ------------------------
+   1)if
+   2)if-else 
+   3)if- elseif - elseif.......ntimes(esleif)...
+   4)if- elseif - elseif.......ntimes(esleif)...else
+   5)switch
+   
+   1)if:
+   -----
+   
+   Ex:	int number=1;
+		if(number>0)
+		{
+			System.out.println("Positive Number");
+		}
+		
+   2)if(condition)-else:
+   ---------------------
+   
+   
+   Ex:
+		int number=-1;
+		if(number>0)
+		{
+			System.out.println("Positive Number");
+		}
+		else
+		{
+			System.out.println("Negative Number");
+		}
+		
+		
+		
+   3) if(condition)-else if(condition)-else
+   ---------------------
+   int number=1;
+		if(number>0)
+		{
+			System.out.println("Positive Number");
+		}
+		else if(number==0)
+		{
+			System.out.println("Zero Number");
+		}
+		else {
+			System.out.println("Negative Number");
+		}
+		
+	4) Switch Case:
+	---------------
+	
+	swith(number/char/string/boolean)
+	{
+	 case 1: statement; break;
+	 case 1: statement; break;
+	 case 1: statement; break;
+	 case 1: statement; break;
+	 }
+	
+	
+	Ex:
+	int roomNo=6;
+		switch (roomNo) {
+		
+		case 1: System.out.println("Room No 1-Bulb ON");
+				break;
+		case 2: System.out.println("Room No 2-Bulb ON");
+				break;
+		case 3: System.out.println("Room No 3-Bulb ON");
+				break;
+		case 4: System.out.println("Room No 4-Bulb ON");
+				break;
+		case 5: System.out.println("Room No 5-Bulb ON");
+				break;
+		default:
+				System.out.println("Please provide the valid room no(1,2,3,4,5)");
+		
+		}
+		
+	
+Nested for loop:
+----------------
+One for loop is present inside another for loop	
+
+Ex:
+		for(int i=0;i<=5;i++) --> Rows
+		{
+				for(int j=0;j<=5;j++) --> Rows
+				{
+				
+				}
+		}
+			Columns
+ROWS		1 2 3 4 5
+			2
+			3
+			4
+			5
+			
+			
+Patterns:
+-------------
+
+
+
+j
+
+1 1 1 1 1  ->i
+2 2 2 2 2 
+3 3 3 3 3 
+4 4 4 4 4 
+5 5 5 5 5 
+
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+
+a a a a a 
+b b b b b 
+c c c c c 
+d d d d d 
+
+a b c d e 
+a b c d e 
+a b c d e 
+a b c d e 
+
+
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+
+
+1 
+2 2 
+3 3 3 
+4 4 4 4 
+5 5 5 5 5 
+
+
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5 
+
+
+1 2 3 4 5 
+2 3 4 5 
+3 4 5 
+4 5 
+5 
+
+1 1 1 1 1 
+2 2 2 2 
+3 3 3 
+4 4 
+5 
+
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+
+--- Bottom Left Triangle ---
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+
+--- Bottom Right Triangle ---
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * * 
+
+
+--- Top Left Triangle ---
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+
+--- Top Right Triangle ---
+* * * * * 
+  * * * * 
+    * * * 
+      * * 
+        * 
+
+
+*
+
+
+1) Multiplication table of a given number
+2) Factorial of a number using a loop[6->1,2,3,6]
+3) Fibonacci series up to n terms[0,1,1,2,3...]
+4) Check if a number is prime or not  //1,itself
+5) Check if a number is a palindrome//11,121,1234321....
+6) Check if a number is an Armstrong number-> 1->1 power 1, 123-->1 pw3+2pow3+3 power 3 153=>1+125+27=153
+7) Sum of digits of a number=12345=>1+2+3+4+5=15
+8) Reverse a number==> 12345=> 54321
+9) Greatest of three numbers using if-else==> a=10,b=30,c=60
+10) Count even and odd digits in a number
+		
+	
+   
+1) Multiplication table of a given number:
+-------------------------------------------
+for(1-10)
+println(n+"X"+i+"="+(n*i))
+
+2) Factorial of a number using a loop[6->1,2,3,6]
+-------------------------------------------------
+for(1-6)
+if(n%i==0)
+    println(i)
+
+3) Fibonacci series up to n terms[0,1,1,2,3,5...]
+--------------------------------------------------
+int a=0;
+int b=1;
+int c=a+b;
+println(c);
+     a=c;
+	 c=b;
+4) Check if a number is prime or not  //1,itself [1,2,3,5]
+------------------------------------------------------------
+int count=0;
+for(int i=1;i<=n;i++)
+{
+   if(n%i==0)
+   {
+    count++;
+   }
+
+}
+if(count==2)
+{
+ System.out.println("Prime number");
+}
+ else{
+ System.out.println("Not a prime Number")
+
+
+
+
+
+
+5) Check if a number is a palindrome
+----------------------------------------
+-->121
+
+int n = sc.nextInt(); //12321%10 ==>1232.1
+		
+		int rem,sum=0;
+		int temp=n;
+		
+		while(n>0)
+		{
+			rem=n%10;//12321,1232,123,1  //it will collect the  last value
+			sum=sum*10+rem;//12321
+			n=n/10; //123,12,1  //it will remove the last value
+		}
+   
+
+7) Sum of digits of a number:
+-----------------------------
+	int num = 1234567;
+		int rem, sum = 0;
+
+		while (num > 0) {
+			rem = num % 10;
+			sum = sum + rem;
+			num = num / 10;
+		}
+		
+		System.out.println(sum);
+
+7) Sum of digits of square of a number:
+-----------------------------
+	int num = 1234567;
+		int rem, sum = 0;
+
+		while (num > 0) {
+			rem = num % 10;
+			sum = sum + (rem*rem);
+			num = num / 10;
+		}
+		
+		System.out.println(sum);
+7) Sum of digits of cube of a number:
+-----------------------------
+	int num = 1234567;
+		int rem, sum = 0;
+
+		while (num > 0) {
+			rem = num % 10;
+			sum = sum + (rem*rem*rem);
+			num = num / 10;
+		}
+		
+		System.out.println(sum);
+		
+		
+8) Reverse a number
+--------------------
+int num = 123;//321
+		int rem, sum = 0;
+
+		while (num > 0) {
+			rem = num % 10;
+			sum = sum*10 + rem;  //0*10+3==>3,3*10+2==>32,32*10+1=321
+			num = num / 10;
+		}
+		
+		System.out.println(sum);
+
+
+9) Greatest of three numbers using if-else
+ a=10,b=30,c=20
+ 
+ 
+ int a=10;
+		int b=10;
+		int c=10;
+		
+		if((a>b) && (a>c))
+		{
+			System.out.println("A is a greatest number");
+		}
+		else if((b>a) && (b>c))
+		{
+			System.out.println("B is a greatest number");
+		}
+		else if((c>a) && (c>b))
+		{
+			System.out.println("C is a greatest number");
+		}
+		else
+		{
+			System.out.println("a,b,c are equal");
+		}
+10) Count even and odd digits in a number
+
+
+
+		int num = 12333, rem, even = 0, odd = 0;
+
+		while (num > 0) {
+			rem = num % 10; // 12333
+
+			if (rem % 2 == 0) {
+				even++;
+			} else {
+				odd++;
+
+			}
+			num = num / 10; //// 1
+
+		}
+
+		System.out.println(even);
+		System.out.println(odd);
+		
+		
+String:
+------
+It is pre-defained class.
+String nothing but group of alphanumericspecial Character.
+[a-z][A-Z][0-9][!@#$%^&].
+
+String object we can create 2 wayts;
+-------------------------------------
+1) By Using literal
+   String name="charan";
+2) By using new keyword
+   String str= new String("vinay");
+	
+
+
+
+
+
+		
+
+
+
+
+
+ 
+	  
+	  
+	  
